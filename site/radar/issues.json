@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens",
+    "kind": "daily",
+    "year": 2026,
+    "week": 48,
+    "title": "Google's MaxText framework scales LLM context to 14M tokens",
+    "intro": "Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.",
+    "date": "2026-11-29T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/11/google-long-context-training/",
+      "https://thenewstack.io/aws-nitro-sandboxes-agents/",
+      "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/",
+      "https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/"
+    ]
+  },
+  {
     "slug": "2026-11-28-azure-ai-gateway-now-generally-available",
     "kind": "daily",
     "year": 2026,

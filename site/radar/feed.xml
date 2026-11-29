@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Google&#39;s MaxText framework scales LLM context to 14M tokens</title>
+      <link>https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/</link>
+      <guid>https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/</guid>
+      <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
+      <description>Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.</description>
+    </item>
+    <item>
       <title>Azure AI Gateway now generally available</title>
       <link>https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/</link>
       <guid>https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-10-claude-fable-5-2-mythos-5-2-aws-what-backend-teams-need-know/</guid>
       <pubDate>Tue, 10 Nov 2026 06:00:00 GMT</pubDate>
       <description>Claude Fable 5.2 and Mythos 5.2 are now available on AWS, bringing new capabilities for technical tasks and cybersecurity. Here is what backend teams need to consider.</description>
-    </item>
-    <item>
-      <title>Article: Agentic AI Architecture: Current Challenges and Future Opportunities</title>
-      <link>https://maksym.site/radar/2026-11-09-article-agentic-ai-architecture-current-challenges-future/</link>
-      <guid>https://maksym.site/radar/2026-11-09-article-agentic-ai-architecture-current-challenges-future/</guid>
-      <pubDate>Mon, 09 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Today&#39;s picks start with InfoQ: Article: Agentic AI Architecture: Current Challenges and Future Opportunities</description>
     </item>
   </channel>
 </rss>

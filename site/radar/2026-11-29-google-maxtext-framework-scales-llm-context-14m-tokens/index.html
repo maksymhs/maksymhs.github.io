@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Google&#39;s MaxText framework scales LLM context to 14M tokens · Radar 2026-11-29 · Maksym</title>
+  <meta name="description" content="Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/">
+  <meta property="og:title" content="Google&#39;s MaxText framework scales LLM context to 14M tokens · Radar 2026-11-29 · Maksym">
+  <meta property="og:description" content="Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"Google's MaxText framework scales LLM context to 14M tokens","description":"Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.","datePublished":"2026-11-29T06:00:00.000Z","dateModified":"2026-11-29T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/","mainEntityOfPage":"https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"Google Enhances its Open-Source MaxText Training Framework for Long-Context Training","url":"https://www.infoq.com/news/2026/11/google-long-context-training/","datePublished":"2026-11-28","publisher":{"@type":"Organization","name":"InfoQ"}},{"@type":"CreativeWork","name":"AWS Nitro Sandboxes give AI agents a place to run","url":"https://thenewstack.io/aws-nitro-sandboxes-agents/","datePublished":"2026-11-27","publisher":{"@type":"Organization","name":"The New Stack"}},{"@type":"CreativeWork","name":"Netflix Builds Quasar to Measure the Blast Radius of Library API Changes","url":"https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/","datePublished":"2026-11-27","publisher":{"@type":"Organization","name":"InfoQ"}},{"@type":"CreativeWork","name":"AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts","url":"https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/","datePublished":"2026-11-28","publisher":{"@type":"Organization","name":"InfoQ"}}],"@id":"https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="Google&#39;s MaxText framework scales LLM context to 14M tokens · Radar 2026-11-29 · Maksym">
+<meta name="twitter:description" content="Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>Google&#39;s MaxText framework scales LLM context to 14M tokens</h1>
+        <p class="post-meta">29 Nov 2026 · 4 picks</p>
+        <p class="post-intro">Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://www.infoq.com/news/2026/11/google-long-context-training/" target="_blank" rel="noopener">Google Enhances its Open-Source MaxText Training Framework for Long-Context Training</a></h2>
+            <p class="radar-src">InfoQ · 28 Nov 2026</p>
+            <p>Google has integrated four context-parallelism strategies into its open-source MaxText training framework, allowing long-context training with context lengths up to 14 million tokens on Cloud TPUs. According to Google, context windows have grown from 128K-200K tokens to 1M-2M in just three years. The strategies include All-Gather, All-to-All (Ulysses), P2P (Ring Attention), and A2A + P2P (USP). Google reported significant results with Llama 3.1 8b and its Cloud TPU infrastructure. This development is crucial for backend teams as it enables more efficient training of large language models with extensive context windows. I would verify the compatibility of these strategies with existing training pipelines and assess the performance gains in practical scenarios before adopting them.</p>
+          </li>
+          <li>
+            <h2><a href="https://thenewstack.io/aws-nitro-sandboxes-agents/" target="_blank" rel="noopener">AWS Nitro Sandboxes give AI agents a place to run</a></h2>
+            <p class="radar-src">The New Stack · 27 Nov 2026</p>
+            <p>AWS has introduced Nitro Sandboxes, isolated environments designed for AI agents to run. These sandboxes are based on the AWS Nitro System and are currently in preview, limited to a few AWS regions, instance types, and AI agent frameworks. I would check the specific use cases and limitations of these sandboxes before integrating them into production environments.</p>
+          </li>
+          <li>
+            <h2><a href="https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/" target="_blank" rel="noopener">Netflix Builds Quasar to Measure the Blast Radius of Library API Changes</a></h2>
+            <p class="radar-src">InfoQ · 27 Nov 2026</p>
+            <p>Netflix has developed Quasar, a tool that identifies repositories using specific library API symbols to assess the downstream impact of proposed API changes. According to InfoQ, Quasar combines semantic code indexing with API comparisons and uses the SCIP Code Intelligence Protocol for indexing. It identified 137 repositories affected by a deprecated method removal. This tool can help backend teams manage API changes more effectively.</p>
+          </li>
+          <li>
+            <h2><a href="https://www.infoq.com/news/2026/11/aws-centralized-workforce-access/" target="_blank" rel="noopener">AWS Introduces Centralized Workforce Access to IAM Roles Across Accounts</a></h2>
+            <p class="radar-src">InfoQ · 28 Nov 2026</p>
+            <p>AWS has launched Account Access Manager, which allows centralized assignment of workforce users and groups to existing IAM roles across an organization. According to InfoQ, this improves individual identity attribution and auditability while preserving custom trust policies and ABAC configurations. This tool can enhance security and compliance in multi-account AWS environments.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-11-28-azure-ai-gateway-now-generally-available/" rel="prev">Previous: Azure AI Gateway now generally available</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>
