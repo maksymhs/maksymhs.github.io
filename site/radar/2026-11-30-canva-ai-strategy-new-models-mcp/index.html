@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Canva&#39;s AI strategy: new models and MCP · Radar 2026-11-30 · Maksym</title>
+  <meta name="description" content="Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/">
+  <meta property="og:title" content="Canva&#39;s AI strategy: new models and MCP · Radar 2026-11-30 · Maksym">
+  <meta property="og:description" content="Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"Canva's AI strategy: new models and MCP","description":"Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.","datePublished":"2026-11-30T06:00:00.000Z","dateModified":"2026-11-30T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/","mainEntityOfPage":"https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"How Canva Competes in the AI Era: Models, Evals & MCP","url":"https://latent.space/p/canva/","datePublished":"2026-11-30","publisher":{"@type":"Organization","name":"Latent Space"}},{"@type":"CreativeWork","name":"Introducing Mistral Multimodal Embed","url":"https://mistral.ai/news/mistral-multimodal-embed/","datePublished":"2026-11-30","publisher":{"@type":"Organization","name":"Mistral AI"}},{"@type":"CreativeWork","name":"JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up","url":"https://inside.java/2026/11/30/quality-heads-up/","datePublished":"2026-11-30","publisher":{"@type":"Organization","name":"Inside Java"}}],"@id":"https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="Canva&#39;s AI strategy: new models and MCP · Radar 2026-11-30 · Maksym">
+<meta name="twitter:description" content="Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>Canva&#39;s AI strategy: new models and MCP</h1>
+        <p class="post-meta">30 Nov 2026 · 3 picks</p>
+        <p class="post-intro">Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://latent.space/p/canva/" target="_blank" rel="noopener">How Canva Competes in the AI Era: Models, Evals &amp; MCP</a></h2>
+            <p class="radar-src">Latent Space · 30 Nov 2026</p>
+            <p>Canva released two new AI models, Canva Craft and Canva Brush. Canva Craft, an image generation and editing model, was initially rated 4th on DesignArena&#39;s Image leaderboard but has since dropped to 12th, according to Latent Space. It costs 3 cents per image and is available globally through Dream Lab. Canva Brush, a vision-language model for design, is available in Canva AI on its Pro tier. Notably, Canva has decided not to build a video model from scratch but instead pairs with external video models via its generally available MCP. This strategy allows Canva to integrate advanced AI capabilities without the overhead of developing and maintaining video models in-house. For backend teams, this approach highlights the importance of leveraging existing technologies and protocols to enhance product offerings. I would check how Canva&#39;s MCP implementation handles integration and performance, as this could be a model for other companies looking to adopt similar strategies.</p>
+          </li>
+          <li>
+            <h2><a href="https://mistral.ai/news/mistral-multimodal-embed/" target="_blank" rel="noopener">Introducing Mistral Multimodal Embed</a></h2>
+            <p class="radar-src">Mistral AI · 30 Nov 2026</p>
+            <p>Mistral AI introduced Mistral Multimodal Embed, also known as Clipstral, a 1.2 billion-parameter open-weight multimodal model that unifies images, videos, and multilingual text into a shared embedding space. It outperforms larger models in zero-shot image and video retrieval and classification. This model could be worth watching for teams working on multimodal AI applications.</p>
+          </li>
+          <li>
+            <h2><a href="https://inside.java/2026/11/30/quality-heads-up/" target="_blank" rel="noopener">JDK 28: jlink strip-debug Plugin Filters External Debug Symbols - Quality Outreach Heads-up</a></h2>
+            <p class="radar-src">Inside Java · 30 Nov 2026</p>
+            <p>The OpenJDK Quality Group is promoting testing of FOSS projects with OpenJDK early-access builds. According to Inside Java, in JDK 28, the jlink --strip-debug plugin now excludes external debug symbol files from the generated image, addressing an issue that affected modules built with external debug symbols. This update is relevant for teams working with Java and OpenJDK, as it improves the efficiency of runtime images.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/" rel="prev">Previous: Google&#39;s MaxText framework scales LLM context to 14M tokens</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>
