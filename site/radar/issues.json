@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation",
+    "kind": "daily",
+    "year": 2026,
+    "week": 49,
+    "title": "Google Antigravity's new tools for scientific data curation and citation verification",
+    "intro": "Google DeepMind has introduced new tools in Antigravity for scientific data curation and citation verification, which could significantly impact how backend engineers handle data integrity and provenance.",
+    "date": "2026-12-02T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://deepmind.google/blog/scientific-data-curation-citation-verification-with-google-antigravity/",
+      "https://www.infoq.com/news/2026/12/aws-strands-rust-preview/",
+      "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+      "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/"
+    ]
+  },
+  {
     "slug": "2026-11-30-canva-ai-strategy-new-models-mcp",
     "kind": "daily",
     "year": 2026,
