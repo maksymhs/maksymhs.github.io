@@ -25,11 +25,11 @@ AI assistants can query his profile directly through a public MCP server (no aut
 - [All issues](https://maksym.site/radar/): daily news from the LLM and AI world and backend engineering, with a short take on each (RSS and MCP available)
 - [RSS](https://maksym.site/radar/feed.xml)
 <!-- radar:start -->
+- [Datasette 1.0a47 brings new table features](https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/): Datasette 1.0a47 introduces significant improvements for table management, including reordering columns and customizable label templates.
 - [Google Antigravity's new tools for scientific data curation and citation verification](https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/): Google DeepMind has introduced new tools in Antigravity for scientific data curation and citation verification, which could significantly impact how backend engineers handle data integrity and provenance.
 - [Canva's AI strategy: new models and MCP](https://maksym.site/radar/2026-11-30-canva-ai-strategy-new-models-mcp/): Canva has released two new AI models for image generation and editing, and is leveraging the Model Context Protocol to integrate external video models. This move is significant for backend teams working on AI-assisted design tools.
 - [Google's MaxText framework scales LLM context to 14M tokens](https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/): Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.
 - [Azure AI Gateway now generally available](https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/): Microsoft's Azure AI Gateway is now generally available, supporting multiple AI models and offering a cost-based model router.
-- [Verifiable Social Reasoning for LLM Assistants](https://maksym.site/radar/2026-11-27-verifiable-social-reasoning-llm-assistants/): Today's picks start with Google Research: Verifiable Social Reasoning for LLM Assistants
 <!-- radar:end -->
 
 ## Optional

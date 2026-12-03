@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Datasette 1.0a47 brings new table features</title>
+      <link>https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/</link>
+      <guid>https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/</guid>
+      <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Datasette 1.0a47 introduces significant improvements for table management, including reordering columns and customizable label templates.</description>
+    </item>
+    <item>
       <title>Google Antigravity&#39;s new tools for scientific data curation and citation verification</title>
       <link>https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/</link>
       <guid>https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-13-aws-launches-sglang-neuron-trainium-natera-lab-ops-agent/</guid>
       <pubDate>Fri, 13 Nov 2026 06:00:00 GMT</pubDate>
       <description>AWS released SGLang-Neuron for Trainium, enabling frontier AI models. Natera built an agentic AI system for lab operations with Amazon Bedrock AgentCore.</description>
-    </item>
-    <item>
-      <title>Kiji Inspector explains AI agent decisions</title>
-      <link>https://maksym.site/radar/2026-11-12-kiji-inspector-explains-ai-agent-decisions/</link>
-      <guid>https://maksym.site/radar/2026-11-12-kiji-inspector-explains-ai-agent-decisions/</guid>
-      <pubDate>Thu, 12 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Dataiku&#39;s Kiji Inspector uses Sparse Autoencoders to explain AI agent decisions, while AWS releases a local emulator for its services.</description>
     </item>
   </channel>
 </rss>
