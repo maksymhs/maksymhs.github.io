@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-04-handling-irreducibility-jvm-c2-compiler",
+    "kind": "daily",
+    "year": 2026,
+    "week": 49,
+    "title": "Handling Irreducibility in JVM's C2 Compiler",
+    "intro": "Oskar's master's thesis on handling irreducibility in the JVM's C2 compiler highlights challenges and solutions for optimizing Java bytecode.",
+    "date": "2026-12-04T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://inside.java/2026/12/03/irreducibility-in-jit/",
+      "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+      "https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/",
+      "https://huggingface.co/blog/qwen4"
+    ]
+  },
+  {
     "slug": "2026-12-03-datasette-1-0a47-brings-new-table-features",
     "kind": "daily",
     "year": 2026,

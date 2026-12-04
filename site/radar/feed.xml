@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Handling Irreducibility in JVM&#39;s C2 Compiler</title>
+      <link>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</link>
+      <guid>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</guid>
+      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.</description>
+    </item>
+    <item>
       <title>Datasette 1.0a47 brings new table features</title>
       <link>https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/</link>
       <guid>https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-14-google-search-gets-major-upgrade-gemini-4-hydrogen/</guid>
       <pubDate>Sat, 14 Nov 2026 06:00:00 GMT</pubDate>
       <description>Google Search has received a significant upgrade with Gemini 4 Hydrogen, enhancing user navigation and intent understanding. This upgrade supports simultaneous queries and structured information display, providing more visual content.</description>
-    </item>
-    <item>
-      <title>AWS launches SGLang-Neuron for Trainium, Natera&#39;s lab ops agent</title>
-      <link>https://maksym.site/radar/2026-11-13-aws-launches-sglang-neuron-trainium-natera-lab-ops-agent/</link>
-      <guid>https://maksym.site/radar/2026-11-13-aws-launches-sglang-neuron-trainium-natera-lab-ops-agent/</guid>
-      <pubDate>Fri, 13 Nov 2026 06:00:00 GMT</pubDate>
-      <description>AWS released SGLang-Neuron for Trainium, enabling frontier AI models. Natera built an agentic AI system for lab operations with Amazon Bedrock AgentCore.</description>
     </item>
   </channel>
 </rss>

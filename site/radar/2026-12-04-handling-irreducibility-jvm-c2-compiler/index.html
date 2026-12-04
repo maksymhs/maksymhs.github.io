@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Handling Irreducibility in JVM&#39;s C2 Compiler · Radar 2026-12-04 · Maksym</title>
+  <meta name="description" content="Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/">
+  <meta property="og:title" content="Handling Irreducibility in JVM&#39;s C2 Compiler · Radar 2026-12-04 · Maksym">
+  <meta property="og:description" content="Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"Handling Irreducibility in JVM's C2 Compiler","description":"Oskar's master's thesis on handling irreducibility in the JVM's C2 compiler highlights challenges and solutions for optimizing Java bytecode.","datePublished":"2026-12-04T06:00:00.000Z","dateModified":"2026-12-04T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/","mainEntityOfPage":"https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"Handling Irreducibility in a Just-in-Time Compiler","url":"https://inside.java/2026/12/03/irreducibility-in-jit/","datePublished":"2026-12-03","publisher":{"@type":"Organization","name":"Inside Java"}},{"@type":"CreativeWork","name":"Introducing mid-conversation instructions in the Gemini API","url":"https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/","datePublished":"2026-12-03","publisher":{"@type":"Organization","name":"Google"}},{"@type":"CreativeWork","name":"Introducing MedGemma 2: Our most capable open model for health AI developers","url":"https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/","datePublished":"2026-12-03","publisher":{"@type":"Organization","name":"Google Research"}},{"@type":"CreativeWork","name":"Welcome Qwen 4: Cutting-edge intelligence on-device","url":"https://huggingface.co/blog/qwen4","datePublished":"2026-12-04","publisher":{"@type":"Organization","name":"Hugging Face"}}],"@id":"https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="Handling Irreducibility in JVM&#39;s C2 Compiler · Radar 2026-12-04 · Maksym">
+<meta name="twitter:description" content="Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>Handling Irreducibility in JVM&#39;s C2 Compiler</h1>
+        <p class="post-meta">4 Dec 2026 · 4 picks</p>
+        <p class="post-intro">Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://inside.java/2026/12/03/irreducibility-in-jit/" target="_blank" rel="noopener">Handling Irreducibility in a Just-in-Time Compiler</a></h2>
+            <p class="radar-src">Inside Java · 3 Dec 2026</p>
+            <p>Oskar, a recent graduate from KTH Royal Institute of Technology, investigated handling irreducible control flow graphs in the JVM&#39;s C2 compiler. According to Inside Java, irreducible control flow graphs, which have cycles with multiple entry points, pose challenges for compiler optimizations. Java bytecode and languages like Kotlin can generate irreducible bytecode, and On-Stack Replacement (OSR) can further complicate this. Currently, the HotSpot JVM avoids loop optimizations for methods with irreducible control flow. Two approaches to handle this are node splitting, which duplicates nodes to create a single entry point but increases code size, and dispatching, which introduces a new common entry point without significantly increasing graph size but adds state and instructions. Optimizing irreducible control flow is crucial for backend teams working with JVM languages, as it can lead to more efficient and reliable code. I would consider how these approaches affect performance and code maintainability in real-world applications.</p>
+          </li>
+          <li>
+            <h2><a href="https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/" target="_blank" rel="noopener">Introducing mid-conversation instructions in the Gemini API</a></h2>
+            <p class="radar-src">Google · 3 Dec 2026</p>
+            <p>Google&#39;s Gemini API now supports mid-conversation system instruction and tool changes, allowing agents to adapt to new rules and tools without re-reading the entire conversation. This feature could be useful for backend teams developing AI-driven applications, as it reduces costs and improves flexibility. I would consider how this feature integrates with existing systems and its impact on performance.</p>
+          </li>
+          <li>
+            <h2><a href="https://research.google/blog/introducing-medgemma-2-our-most-capable-open-model-for-health-ai-developers/" target="_blank" rel="noopener">Introducing MedGemma 2: Our most capable open model for health AI developers</a></h2>
+            <p class="radar-src">Google Research · 3 Dec 2026</p>
+            <p>Google Research introduced MedGemma 2, an open model for health AI developers built on Gemma 4, with native medical tool calling and grounding capabilities. This model could be valuable for health-related backend systems, providing advanced AI capabilities for medical data processing.</p>
+          </li>
+          <li>
+            <h2><a href="https://huggingface.co/blog/qwen4" target="_blank" rel="noopener">Welcome Qwen 4: Cutting-edge intelligence on-device</a></h2>
+            <p class="radar-src">Hugging Face · 4 Dec 2026</p>
+            <p>The Alibaba Qwen Team released Qwen4-35B-A3B, a multimodal mixture-of-experts model supporting text, image, and video inputs with a 1M token context window. According to Hugging Face, this model is licensed under Apache-2.0 and has day-0 support across various platforms. This model could be useful for backend teams developing applications that require advanced multimodal processing.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/" rel="prev">Previous: Datasette 1.0a47 brings new table features</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>
