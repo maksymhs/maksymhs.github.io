@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>AI model pretraining loss trends and their implications</title>
+      <link>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</link>
+      <guid>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</guid>
+      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.</description>
+    </item>
+    <item>
       <title>Handling Irreducibility in JVM&#39;s C2 Compiler</title>
       <link>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</link>
       <guid>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-15-anthropic-ai-powered-code-review-boosts-pull-request-quality/</guid>
       <pubDate>Sun, 15 Nov 2026 06:00:00 GMT</pubDate>
       <description>Anthropic&#39;s new AI-powered code review process for Claude Code shows significant improvements in pull request quality and efficiency. I would check how such a system could fit into existing workflows.</description>
-    </item>
-    <item>
-      <title>Google Search gets a major upgrade with Gemini 4 Hydrogen</title>
-      <link>https://maksym.site/radar/2026-11-14-google-search-gets-major-upgrade-gemini-4-hydrogen/</link>
-      <guid>https://maksym.site/radar/2026-11-14-google-search-gets-major-upgrade-gemini-4-hydrogen/</guid>
-      <pubDate>Sat, 14 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Google Search has received a significant upgrade with Gemini 4 Hydrogen, enhancing user navigation and intent understanding. This upgrade supports simultaneous queries and structured information display, providing more visual content.</description>
     </item>
   </channel>
 </rss>

@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AI model pretraining loss trends and their implications · Radar 2026-12-05 · Maksym</title>
+  <meta name="description" content="Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/">
+  <meta property="og:title" content="AI model pretraining loss trends and their implications · Radar 2026-12-05 · Maksym">
+  <meta property="og:description" content="Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"AI model pretraining loss trends and their implications","description":"Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.","datePublished":"2026-12-05T06:00:00.000Z","dateModified":"2026-12-05T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/","mainEntityOfPage":"https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"Measuring model capabilities for pacing the frontier","url":"https://www.anthropic.com/research/measuring-capabilities-pacing-frontier","datePublished":"2026-12-04","publisher":{"@type":"Organization","name":"Anthropic Research"}},{"@type":"CreativeWork","name":"Sierra completes 3 months of work in 2 days with Codex","url":"https://openai.com/business/customer-stories/sierra-internal-ai-codex","datePublished":"2026-12-04","publisher":{"@type":"Organization","name":"OpenAI"}},{"@type":"CreativeWork","name":"HyperTransport: Amortized Conditioning of T2I Generative Models","url":"https://machinelearning.apple.com/research/hypertransport-amortized-conditioning","datePublished":"2026-12-03","publisher":{"@type":"Organization","name":"Apple Machine Learning"}},{"@type":"CreativeWork","name":"Claude Code will now summarize your session at 400K tokens instead of 1M","url":"https://thenewstack.io/claude-code-400k-autocompact/","datePublished":"2026-12-04","publisher":{"@type":"Organization","name":"The New Stack"}}],"@id":"https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="AI model pretraining loss trends and their implications · Radar 2026-12-05 · Maksym">
+<meta name="twitter:description" content="Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>AI model pretraining loss trends and their implications</h1>
+        <p class="post-meta">5 Dec 2026 · 4 picks</p>
+        <p class="post-intro">Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://www.anthropic.com/research/measuring-capabilities-pacing-frontier" target="_blank" rel="noopener">Measuring model capabilities for pacing the frontier</a></h2>
+            <p class="radar-src">Anthropic Research · 4 Dec 2026</p>
+            <p>Jakub Pachocki, OpenAI’s Chief Scientist, published OpenAI’s pretraining loss trend over time, going back to GPT-3.5. Jared Kaplan, Co-founder and Chief Science Officer at Anthropic, shared Anthropic’s pretraining loss curve. Pretraining loss measures the ability of raw pretrained LLMs to compress information in text. According to Anthropic, this metric does not depend on the second stage of training, reinforcement learning (RL). However, it has three drawbacks as a basis for a limit: it misses a lot about what makes models capable, it is easy to game or Goodhart, and limiting pretraining loss would incentivize labs to do more RL. I would check how this metric is being used in practice to evaluate model capabilities and whether it aligns with real-world performance. Understanding the limitations of pretraining loss is crucial for backend teams to make informed decisions about adopting AI models.</p>
+          </li>
+          <li>
+            <h2><a href="https://openai.com/business/customer-stories/sierra-internal-ai-codex" target="_blank" rel="noopener">Sierra completes 3 months of work in 2 days with Codex</a></h2>
+            <p class="radar-src">OpenAI · 4 Dec 2026</p>
+            <p>Sierra built an AI platform called Pinecone, which helps employees find answers, prepare for meetings, and ship code. According to OpenAI, more than 90% of Sierra was using Pinecone within 3 months of launch. This demonstrates the potential for AI to significantly accelerate development cycles in backend engineering.</p>
+          </li>
+          <li>
+            <h2><a href="https://machinelearning.apple.com/research/hypertransport-amortized-conditioning" target="_blank" rel="noopener">HyperTransport: Amortized Conditioning of T2I Generative Models</a></h2>
+            <p class="radar-src">Apple Machine Learning · 3 Dec 2026</p>
+            <p>Apple Machine Learning introduced HyperTransport, a hypernetwork framework that amortizes the cost of activation steering by mapping embeddings from a pretrained encoder directly to intervention parameters. According to the article, HyperTransport produces each new intervention in a single hypernetwork forward pass, 3600–7000×faster than per-concept fitting. This could be worth watching for teams looking to optimize generative models.</p>
+          </li>
+          <li>
+            <h2><a href="https://thenewstack.io/claude-code-400k-autocompact/" target="_blank" rel="noopener">Claude Code will now summarize your session at 400K tokens instead of 1M</a></h2>
+            <p class="radar-src">The New Stack · 4 Dec 2026</p>
+            <p>Claude Code has reduced its session summary token limit from 1M to 400K tokens. This change could impact how developers use AI-assisted coding tools. Teams should evaluate how this affects the quality and completeness of session summaries and whether it meets their specific needs.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/" rel="prev">Previous: Handling Irreducibility in JVM&#39;s C2 Compiler</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>

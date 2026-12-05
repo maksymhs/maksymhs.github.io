@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-05-ai-model-pretraining-loss-trends-their-implications",
+    "kind": "daily",
+    "year": 2026,
+    "week": 49,
+    "title": "AI model pretraining loss trends and their implications",
+    "intro": "Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.",
+    "date": "2026-12-05T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+      "https://openai.com/business/customer-stories/sierra-internal-ai-codex",
+      "https://machinelearning.apple.com/research/hypertransport-amortized-conditioning",
+      "https://thenewstack.io/claude-code-400k-autocompact/"
+    ]
+  },
+  {
     "slug": "2026-12-04-handling-irreducibility-jvm-c2-compiler",
     "kind": "daily",
     "year": 2026,
