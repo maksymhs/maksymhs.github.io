@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
+      <link>https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/</link>
+      <guid>https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/</guid>
+      <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography</description>
+    </item>
+    <item>
       <title>AI model pretraining loss trends and their implications</title>
       <link>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</link>
       <guid>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-16-llama-cpp-1-0-0-new-foundation-local-ai/</guid>
       <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
       <description>Llama.cpp 1.0.0 was released, supporting multi-modal LLMs on a wide range of hardware. I would evaluate how it fits into the backend toolchain.</description>
-    </item>
-    <item>
-      <title>Anthropic&#39;s AI-powered code review boosts pull request quality</title>
-      <link>https://maksym.site/radar/2026-11-15-anthropic-ai-powered-code-review-boosts-pull-request-quality/</link>
-      <guid>https://maksym.site/radar/2026-11-15-anthropic-ai-powered-code-review-boosts-pull-request-quality/</guid>
-      <pubDate>Sun, 15 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Anthropic&#39;s new AI-powered code review process for Claude Code shows significant improvements in pull request quality and efficiency. I would check how such a system could fit into existing workflows.</description>
     </item>
   </channel>
 </rss>

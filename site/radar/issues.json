@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography",
+    "kind": "daily",
+    "year": 2026,
+    "week": 49,
+    "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "intro": "Today's picks start with OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+    "date": "2026-12-06T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "https://inside.java/newscast/118/",
+      "https://machinelearning.apple.com/research/fastframes-video-generation",
+      "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/"
+    ]
+  },
+  {
     "slug": "2026-12-05-ai-model-pretraining-loss-trends-their-implications",
     "kind": "daily",
     "year": 2026,
