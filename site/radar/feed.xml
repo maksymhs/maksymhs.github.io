@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...</title>
+      <link>https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/</link>
+      <guid>https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with InfoQ: Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes</description>
+    </item>
+    <item>
       <title>Joint statement from OpenAI and Anthropic on recent advances in cryptography</title>
       <link>https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/</link>
       <guid>https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-17-accelerate-molecular-dynamics-simulations-accurate-flexible/</guid>
       <pubDate>Tue, 17 Nov 2026 06:00:00 GMT</pubDate>
       <description>Today&#39;s picks start with NVIDIA Developer: Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVIDIA cuPotential</description>
-    </item>
-    <item>
-      <title>Llama.cpp 1.0.0: a new foundation for local AI</title>
-      <link>https://maksym.site/radar/2026-11-16-llama-cpp-1-0-0-new-foundation-local-ai/</link>
-      <guid>https://maksym.site/radar/2026-11-16-llama-cpp-1-0-0-new-foundation-local-ai/</guid>
-      <pubDate>Mon, 16 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Llama.cpp 1.0.0 was released, supporting multi-modal LLMs on a wide range of hardware. I would evaluate how it fits into the backend toolchain.</description>
     </item>
   </channel>
 </rss>

@@ -25,11 +25,11 @@ AI assistants can query his profile directly through a public MCP server (no aut
 - [All issues](https://maksym.site/radar/): daily news from the LLM and AI world and backend engineering, with a short take on each (RSS and MCP available)
 - [RSS](https://maksym.site/radar/feed.xml)
 <!-- radar:start -->
+- [Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...](https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/): Today's picks start with InfoQ: Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/): Today's picks start with OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography
 - [AI model pretraining loss trends and their implications](https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/): Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.
 - [Handling Irreducibility in JVM's C2 Compiler](https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/): Oskar's master's thesis on handling irreducibility in the JVM's C2 compiler highlights challenges and solutions for optimizing Java bytecode.
 - [Datasette 1.0a47 brings new table features](https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/): Datasette 1.0a47 introduces significant improvements for table management, including reordering columns and customizable label templates.
-- [Google Antigravity's new tools for scientific data curation and citation verification](https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/): Google DeepMind has introduced new tools in Antigravity for scientific data curation and citation verification, which could significantly impact how backend engineers handle data integrity and provenance.
 <!-- radar:end -->
 
 ## Optional
