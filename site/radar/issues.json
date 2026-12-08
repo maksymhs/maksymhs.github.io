@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-08-openai-performance-factory-speeds-up-chatgpt",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "OpenAI's Performance Factory speeds up ChatGPT",
+    "intro": "OpenAI has developed a system to keep ChatGPT running fast, and Amazon released a new model. Here is what it means for backend teams.",
+    "date": "2026-12-08T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/openai-performance-factory/",
+      "https://www.infoq.com/news/2026/12/amazon-ergo/",
+      "https://huggingface.co/blog/harness-adapters-for-all",
+      "https://aws.amazon.com/blogs/machine-learning/unify-multi-service-authentication-for-ai-agents-with-agentcore-gateway/"
+    ]
+  },
+  {
     "slug": "2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential",
     "kind": "daily",
     "year": 2026,

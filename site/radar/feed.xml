@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>OpenAI&#39;s Performance Factory speeds up ChatGPT</title>
+      <link>https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/</link>
+      <guid>https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/</guid>
+      <pubDate>Tue, 08 Dec 2026 06:00:00 GMT</pubDate>
+      <description>OpenAI has developed a system to keep ChatGPT running fast, and Amazon released a new model. Here is what it means for backend teams.</description>
+    </item>
+    <item>
       <title>Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...</title>
       <link>https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/</link>
       <guid>https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-18-nvidia-sparse-attention-efficient-long-context-inference/</guid>
       <pubDate>Wed, 18 Nov 2026 06:00:00 GMT</pubDate>
       <description>NVIDIA&#39;s latest advancements in sparse attention for efficient long-context inference are significant for backend teams dealing with large-scale AI models. Muse&#39;s expansion into Australia and Rakbank&#39;s observability setup are also noteworthy.</description>
-    </item>
-    <item>
-      <title>Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVID...</title>
-      <link>https://maksym.site/radar/2026-11-17-accelerate-molecular-dynamics-simulations-accurate-flexible/</link>
-      <guid>https://maksym.site/radar/2026-11-17-accelerate-molecular-dynamics-simulations-accurate-flexible/</guid>
-      <pubDate>Tue, 17 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Today&#39;s picks start with NVIDIA Developer: Accelerate Molecular Dynamics Simulations with Accurate, Flexible Primitives Using NVIDIA cuPotential</description>
     </item>
   </channel>
 </rss>
