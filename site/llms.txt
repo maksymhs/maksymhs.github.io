@@ -25,11 +25,11 @@ AI assistants can query his profile directly through a public MCP server (no aut
 - [All issues](https://maksym.site/radar/): daily news from the LLM and AI world and backend engineering, with a short take on each (RSS and MCP available)
 - [RSS](https://maksym.site/radar/feed.xml)
 <!-- radar:start -->
+- [PayPal's MCP Gateway handles 3.6M tool calls across 200 servers](https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/): PayPal's MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.
 - [OpenAI's Performance Factory speeds up ChatGPT](https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/): OpenAI has developed a system to keep ChatGPT running fast, and Amazon released a new model. Here is what it means for backend teams.
 - [Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runt...](https://maksym.site/radar/2026-12-07-podcast-object-capabilities-ai-agents-preventing-credential/): Today's picks start with InfoQ: Podcast: Object Capabilities for AI Agents: Preventing Credential Leaks in Agentic Runtimes
 - [Joint statement from OpenAI and Anthropic on recent advances in cryptography](https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/): Today's picks start with OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography
 - [AI model pretraining loss trends and their implications](https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/): Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.
-- [Handling Irreducibility in JVM's C2 Compiler](https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/): Oskar's master's thesis on handling irreducibility in the JVM's C2 compiler highlights challenges and solutions for optimizing Java bytecode.
 <!-- radar:end -->
 
 ## Optional

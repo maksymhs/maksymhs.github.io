@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers · Radar 2026-12-09 · Maksym</title>
+  <meta name="description" content="PayPal&#39;s MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/">
+  <meta property="og:title" content="PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers · Radar 2026-12-09 · Maksym">
+  <meta property="og:description" content="PayPal&#39;s MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"PayPal's MCP Gateway handles 3.6M tool calls across 200 servers","description":"PayPal's MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.","datePublished":"2026-12-09T06:00:00.000Z","dateModified":"2026-12-09T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/","mainEntityOfPage":"https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers","url":"https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/","datePublished":"2026-12-09","publisher":{"@type":"Organization","name":"InfoQ"}},{"@type":"CreativeWork","name":"Scaling a coordinated response to critical vulnerabilities","url":"https://openai.com/index/vulnerability-response-with-ai","datePublished":"2026-12-08","publisher":{"@type":"Organization","name":"OpenAI"}},{"@type":"CreativeWork","name":"Anthropic blocks Claude from cybersecurity research that could crack encryption","url":"https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research","datePublished":"2026-12-08","publisher":{"@type":"Organization","name":"The Verge AI"}},{"@type":"CreativeWork","name":"Can Your Agent's Memory Find the Answer? Introducing recall-eval","url":"https://huggingface.co/blog/recall-eval","datePublished":"2026-12-09","publisher":{"@type":"Organization","name":"Hugging Face"}}],"@id":"https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers · Radar 2026-12-09 · Maksym">
+<meta name="twitter:description" content="PayPal&#39;s MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers</h1>
+        <p class="post-meta">9 Dec 2026 · 4 picks</p>
+        <p class="post-intro">PayPal&#39;s MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/" target="_blank" rel="noopener">PayPal MCP Gateway Handles 3.6M Tool Calls Across Nearly 200 Servers</a></h2>
+            <p class="radar-src">InfoQ · 9 Dec 2026</p>
+            <p>PayPal has built an enterprise Model Context Protocol (MCP) gateway that connects nearly 200 active MCP servers. According to InfoQ, the gateway has handled over 3.6 million tool calls. The platform centralizes connectivity, identity, authorization, and tool discovery, providing a common connection for employees, internal agents, and approved external clients. The gateway uses central identity and access management (IAM) roles and an authentication SDK, applying checks to tool requests and responses and recording relevant audit information. This approach addresses the context overhead of large tool catalogs with two meta-tools: tool_search and execute_tool. I would check how their approach to identity and access management could apply to internal tooling. I would also verify how their tool discovery and audit mechanisms could improve the security and efficiency of tool integration in regulated environments.</p>
+          </li>
+          <li>
+            <h2><a href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener">Scaling a coordinated response to critical vulnerabilities</a></h2>
+            <p class="radar-src">OpenAI · 8 Dec 2026</p>
+            <p>OpenAI&#39;s AI models helped uncover critical vulnerabilities in software like .NET and PHP. According to OpenAI, researchers used Codex and Daybreak models to find flaws that could allow unauthenticated remote code execution. This is a significant development in AI-assisted security research.</p>
+          </li>
+          <li>
+            <h2><a href="https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research" target="_blank" rel="noopener">Anthropic blocks Claude from cybersecurity research that could crack encryption</a></h2>
+            <p class="radar-src">The Verge AI · 8 Dec 2026</p>
+            <p>Anthropic is blocking Claude from developing new ways to break cryptography due to recent advancements that led AI models to find weaknesses in cryptography. According to The Verge AI, the safeguards apply to several versions of Claude and prevent users from researching attacks on standard algorithms and their post-quantum replacements. This policy change highlights the growing need for ethical guidelines in AI development.</p>
+          </li>
+          <li>
+            <h2><a href="https://huggingface.co/blog/recall-eval" target="_blank" rel="noopener">Can Your Agent&#39;s Memory Find the Answer? Introducing recall-eval</a></h2>
+            <p class="radar-src">Hugging Face · 9 Dec 2026</p>
+            <p>Hugging Face introduced recall-eval, a dataset for measuring how well memory tools find answers in real coding-agent transcripts. The dataset includes 676 questions across six sets in multiple languages and provides standard session traces and a baseline memory tool. This dataset could be valuable for evaluating and improving the performance of memory tools in coding agents.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-12-08-openai-performance-factory-speeds-up-chatgpt/" rel="prev">Previous: OpenAI&#39;s Performance Factory speeds up ChatGPT</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>

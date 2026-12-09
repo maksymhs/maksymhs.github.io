@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "PayPal's MCP Gateway handles 3.6M tool calls across 200 servers",
+    "intro": "PayPal's MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.",
+    "date": "2026-12-09T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/paypal-mcp-gateway-tool/",
+      "https://openai.com/index/vulnerability-response-with-ai",
+      "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+      "https://huggingface.co/blog/recall-eval"
+    ]
+  },
+  {
     "slug": "2026-12-08-openai-performance-factory-speeds-up-chatgpt",
     "kind": "daily",
     "year": 2026,
