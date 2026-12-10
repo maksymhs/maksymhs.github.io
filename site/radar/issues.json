@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "Databox's Genie gains long-term memory with Amazon Bedrock",
+    "intro": "Databox's AI analyst Genie now remembers user preferences and chat history, thanks to Amazon Bedrock AgentCore Memory. This update could change how backend teams think about personalization.",
+    "date": "2026-12-10T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://aws.amazon.com/blogs/machine-learning/how-databox-built-personalization-into-genie-with-amazon-bedrock-agentcore-memory/",
+      "https://www.infoq.com/news/2026/12/anthropic-agent-harnesses/",
+      "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/",
+      "https://inside.java/2026/12/10/devoxxbelgium-big-runtimes-efficient-program/"
+    ]
+  },
+  {
     "slug": "2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers",
     "kind": "daily",
     "year": 2026,

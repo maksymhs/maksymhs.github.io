@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Databox&#39;s Genie gains long-term memory with Amazon Bedrock</title>
+      <link>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</link>
+      <guid>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</guid>
+      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Databox&#39;s AI analyst Genie now remembers user preferences and chat history, thanks to Amazon Bedrock AgentCore Memory. This update could change how backend teams think about personalization.</description>
+    </item>
+    <item>
       <title>PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers</title>
       <link>https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/</link>
       <guid>https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-20-google-tool-retrieval-gemini-aws-agent-built-emulator/</guid>
       <pubDate>Fri, 20 Nov 2026 06:00:00 GMT</pubDate>
       <description>Google&#39;s new Tool Retrieval for Gemini and AWS&#39;s agent-built emulator are both significant steps in the evolution of AI-assisted engineering.</description>
-    </item>
-    <item>
-      <title>Gemini 4 Neon released for engineering, knowledge work and science</title>
-      <link>https://maksym.site/radar/2026-11-19-gemini-4-neon-released-engineering-knowledge-work-science/</link>
-      <guid>https://maksym.site/radar/2026-11-19-gemini-4-neon-released-engineering-knowledge-work-science/</guid>
-      <pubDate>Thu, 19 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Google DeepMind&#39;s Gemini 4 Neon model is now available, with a 1 million-token context window and four scalable thinking levels. It ranks highly on several benchmarks, and its pricing is competitive.</description>
     </item>
   </channel>
 </rss>
