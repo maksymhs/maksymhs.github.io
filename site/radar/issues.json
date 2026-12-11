@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-11-introducing-gpt-6-3-astra",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "Introducing GPT‑6.3 Astra",
+    "intro": "Today's picks start with OpenAI: Introducing GPT‑6.3 Astra",
+    "date": "2026-12-11T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://openai.com/index/introducing-gpt-6-3-astra",
+      "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/",
+      "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "https://www.infoq.com/news/2026/12/gitlab-19-6-ai-governance/"
+    ]
+  },
+  {
     "slug": "2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock",
     "kind": "daily",
     "year": 2026,

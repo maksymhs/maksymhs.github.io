@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Introducing GPT‑6.3 Astra</title>
+      <link>https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/</link>
+      <guid>https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/</guid>
+      <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with OpenAI: Introducing GPT‑6.3 Astra</description>
+    </item>
+    <item>
       <title>Databox&#39;s Genie gains long-term memory with Amazon Bedrock</title>
       <link>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</link>
       <guid>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-21-openai-medchembench-tests-ai-models-medicinal-chemistry/</guid>
       <pubDate>Sat, 21 Nov 2026 06:00:00 GMT</pubDate>
       <description>OpenAI&#39;s new benchmark for AI in drug discovery shows promising results, but practical adoption requires more than just high scores.</description>
-    </item>
-    <item>
-      <title>Google&#39;s Tool Retrieval for Gemini and AWS&#39;s agent-built emulator</title>
-      <link>https://maksym.site/radar/2026-11-20-google-tool-retrieval-gemini-aws-agent-built-emulator/</link>
-      <guid>https://maksym.site/radar/2026-11-20-google-tool-retrieval-gemini-aws-agent-built-emulator/</guid>
-      <pubDate>Fri, 20 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Google&#39;s new Tool Retrieval for Gemini and AWS&#39;s agent-built emulator are both significant steps in the evolution of AI-assisted engineering.</description>
     </item>
   </channel>
 </rss>
