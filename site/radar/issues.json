@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "Quarkus 4.0 raises the bar with Java 21 and new networking layer",
+    "intro": "Quarkus 4.0 is out with Java 21, Vert.x 5, and new experimental features. I would check how these changes affect backend teams.",
+    "date": "2026-12-12T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/quarkus-4-0/",
+      "https://thenewstack.io/astra-ignores-stop-warnings/",
+      "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+      "https://www.infoq.com/news/2026/12/canva-worker-backpressure/"
+    ]
+  },
+  {
     "slug": "2026-12-11-introducing-gpt-6-3-astra",
     "kind": "daily",
     "year": 2026,
