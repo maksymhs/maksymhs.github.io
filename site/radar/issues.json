@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio",
+    "kind": "daily",
+    "year": 2026,
+    "week": 50,
+    "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "intro": "Today's picks start with The Verge AI: OpenAI says GPT-6.3 Astra now natively understands video and audio",
+    "date": "2026-12-13T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+      "https://thenewstack.io/openai-gpt-6-3-astra/",
+      "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+      "https://www.baeldung.com/java-weekly-675"
+    ]
+  },
+  {
     "slug": "2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer",
     "kind": "daily",
     "year": 2026,

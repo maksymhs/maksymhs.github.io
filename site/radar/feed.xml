@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>OpenAI says GPT-6.3 Astra now natively understands video and audio</title>
+      <link>https://maksym.site/radar/2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio/</link>
+      <guid>https://maksym.site/radar/2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio/</guid>
+      <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with The Verge AI: OpenAI says GPT-6.3 Astra now natively understands video and audio</description>
+    </item>
+    <item>
       <title>Quarkus 4.0 raises the bar with Java 21 and new networking layer</title>
       <link>https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/</link>
       <guid>https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-23-openai-perplexity-breakthrough-ai-safety-debate/</guid>
       <pubDate>Mon, 23 Nov 2026 06:00:00 GMT</pubDate>
       <description>OpenAI&#39;s latest AI models have achieved unprecedented perplexity levels, signaling transformative capabilities. Meanwhile, the AI industry debates safety standards and transparency.</description>
-    </item>
-    <item>
-      <title>Google&#39;s Agent Compute Engine for secure AI agent execution</title>
-      <link>https://maksym.site/radar/2026-11-22-google-agent-compute-engine-secure-ai-agent-execution/</link>
-      <guid>https://maksym.site/radar/2026-11-22-google-agent-compute-engine-secure-ai-agent-execution/</guid>
-      <pubDate>Sun, 22 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Google has announced Agent Compute Engine, a managed service for running AI agents in isolated microVMs. This is a significant step in securing AI agent execution environments.</description>
     </item>
   </channel>
 </rss>
