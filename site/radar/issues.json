@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-14-ibm-programmatic-inference-boosts-model-accuracy",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "IBM's Programmatic Inference boosts model accuracy",
+    "intro": "IBM Research's Programmatic Inference (ProgInf) raises the bar for language model accuracy, while DeepSeek's model outperforms GPT-6.2 Sol and Claude Opus 5.5 in coding. Plus, Java news and AI model vulnerabilities.",
+    "date": "2026-12-14T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://huggingface.co/blog/ibm-research/programmatic-inference",
+      "https://thenewstack.io/deepseek-flash-parallel-calls/",
+      "https://www.infoq.com/news/2026/12/java-news-roundup-dec07-2026/",
+      "https://www.microsoft.com/en-us/research/blog/small-model-edits-can-remove-ai-refusal-behavior-but-a-training-based-defense-persists/"
+    ]
+  },
+  {
     "slug": "2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio",
     "kind": "daily",
     "year": 2026,
