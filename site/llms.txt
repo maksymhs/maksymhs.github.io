@@ -25,11 +25,11 @@ AI assistants can query his profile directly through a public MCP server (no aut
 - [All issues](https://maksym.site/radar/): daily news from the LLM and AI world and backend engineering, with a short take on each (RSS and MCP available)
 - [RSS](https://maksym.site/radar/feed.xml)
 <!-- radar:start -->
+- [The limits of AI decision-making in the next economy](https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/): The concept of a 'judgement bubble' where human judgment remains crucial is explored in a new article from OpenAI. Meanwhile, new AI-driven exploitation techniques and disruptions in deceptive recruitment operations highlight the evolving landscape of AI security and ethics.
 - [IBM's Programmatic Inference boosts model accuracy](https://maksym.site/radar/2026-12-14-ibm-programmatic-inference-boosts-model-accuracy/): IBM Research's Programmatic Inference (ProgInf) raises the bar for language model accuracy, while DeepSeek's model outperforms GPT-6.2 Sol and Claude Opus 5.5 in coding. Plus, Java news and AI model vulnerabilities.
 - [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://maksym.site/radar/2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio/): Today's picks start with The Verge AI: OpenAI says GPT-6.3 Astra now natively understands video and audio
 - [Quarkus 4.0 raises the bar with Java 21 and new networking layer](https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/): Quarkus 4.0 is out with Java 21, Vert.x 5, and new experimental features. I would check how these changes affect backend teams.
 - [Introducing GPT‑6.3 Astra](https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/): Today's picks start with OpenAI: Introducing GPT‑6.3 Astra
-- [Databox's Genie gains long-term memory with Amazon Bedrock](https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/): Databox's AI analyst Genie now remembers user preferences and chat history, thanks to Amazon Bedrock AgentCore Memory. This update could change how backend teams think about personalization.
 <!-- radar:end -->
 
 ## Optional

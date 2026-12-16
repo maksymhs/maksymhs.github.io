@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>The limits of AI decision-making in the next economy</title>
+      <link>https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/</link>
+      <guid>https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/</guid>
+      <pubDate>Wed, 16 Dec 2026 06:00:00 GMT</pubDate>
+      <description>The concept of a &#39;judgement bubble&#39; where human judgment remains crucial is explored in a new article from OpenAI. Meanwhile, new AI-driven exploitation techniques and disruptions in deceptive recruitment operations highlight the evolving landscape of AI security and ethics.</description>
+    </item>
+    <item>
       <title>IBM&#39;s Programmatic Inference boosts model accuracy</title>
       <link>https://maksym.site/radar/2026-12-14-ibm-programmatic-inference-boosts-model-accuracy/</link>
       <guid>https://maksym.site/radar/2026-12-14-ibm-programmatic-inference-boosts-model-accuracy/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-25-amateurs-find-exoplanets-openai-codex-astra/</guid>
       <pubDate>Wed, 25 Nov 2026 06:00:00 GMT</pubDate>
       <description>Two amateur astronomers used OpenAI&#39;s Codex and Astra to search for exoplanets in public telescope data, finding signals that professional researchers are now checking.</description>
-    </item>
-    <item>
-      <title>Anthropic&#39;s Claude Ship automates pull requests</title>
-      <link>https://maksym.site/radar/2026-11-24-anthropic-claude-ship-automates-pull-requests/</link>
-      <guid>https://maksym.site/radar/2026-11-24-anthropic-claude-ship-automates-pull-requests/</guid>
-      <pubDate>Tue, 24 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Anthropic&#39;s new product, Claude Ship, can review, fix, and approve pull requests, with implications for backend engineering teams.</description>
     </item>
   </channel>
 </rss>

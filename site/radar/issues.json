@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-16-limits-ai-decision-making-next-economy",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "The limits of AI decision-making in the next economy",
+    "intro": "The concept of a 'judgement bubble' where human judgment remains crucial is explored in a new article from OpenAI. Meanwhile, new AI-driven exploitation techniques and disruptions in deceptive recruitment operations highlight the evolving landscape of AI security and ethics.",
+    "date": "2026-12-16T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://openai.com/index/the-judgement-bubble",
+      "https://openai.com/index/dynamic-weird-machine-programming",
+      "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia",
+      "https://www.anthropic.com/news/policy-principles-embedded-evaluators"
+    ]
+  },
+  {
     "slug": "2026-12-14-ibm-programmatic-inference-boosts-model-accuracy",
     "kind": "daily",
     "year": 2026,
