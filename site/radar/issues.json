@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "Google's Earth AI fights disease outbreaks with new models",
+    "intro": "Google's Earth AI initiative enhances disease outbreak preparedness, and Deutsche Telekom launches a live translation service. Plus, Anthropic's AI agents for hardware control and Google DeepMind's cybersecurity model.",
+    "date": "2026-12-17T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://research.google/blog/building-planetary-resilience-against-disease-outbreaks/",
+      "https://openai.com/business/customer-stories/deutsche-telekom-iaw",
+      "https://thenewstack.io/anthropic-arm-hardware-standard/",
+      "https://deepmind.google/blog/advancing-frontier-cyber-defense-with-gemini-titanium/"
+    ]
+  },
+  {
     "slug": "2026-12-16-limits-ai-decision-making-next-economy",
     "kind": "daily",
     "year": 2026,

@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Google&#39;s Earth AI fights disease outbreaks with new models</title>
+      <link>https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/</link>
+      <guid>https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/</guid>
+      <pubDate>Thu, 17 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Google&#39;s Earth AI initiative enhances disease outbreak preparedness, and Deutsche Telekom launches a live translation service. Plus, Anthropic&#39;s AI agents for hardware control and Google DeepMind&#39;s cybersecurity model.</description>
+    </item>
+    <item>
       <title>The limits of AI decision-making in the next economy</title>
       <link>https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/</link>
       <guid>https://maksym.site/radar/2026-12-16-limits-ai-decision-making-next-economy/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-26-gpt-6-models-design-proteins-openai-claims-math-breakthrough/</guid>
       <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
       <description>OpenAI&#39;s GPT-6 models show new capabilities in protein design and math problem-solving, while Anthropic tests Claude&#39;s robustness.</description>
-    </item>
-    <item>
-      <title>Amateurs find exoplanets with OpenAI Codex and Astra</title>
-      <link>https://maksym.site/radar/2026-11-25-amateurs-find-exoplanets-openai-codex-astra/</link>
-      <guid>https://maksym.site/radar/2026-11-25-amateurs-find-exoplanets-openai-codex-astra/</guid>
-      <pubDate>Wed, 25 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Two amateur astronomers used OpenAI&#39;s Codex and Astra to search for exoplanets in public telescope data, finding signals that professional researchers are now checking.</description>
     </item>
   </channel>
 </rss>
