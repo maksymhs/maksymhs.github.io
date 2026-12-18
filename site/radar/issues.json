@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-18-perfectted-making-ai-everyone-advantage",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "PerfectTed is making AI everyone’s advantage",
+    "intro": "Today's picks start with OpenAI: PerfectTed is making AI everyone’s advantage",
+    "date": "2026-12-18T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://openai.com/business/customer-stories/perfectted",
+      "https://machinelearning.apple.com/research/efficient-mixture-experts-speculative-decoding",
+      "https://deepmind.google/blog/introducing-gemini-live-duplex-1-and-gemini-live-1/",
+      "https://www.anthropic.com/conjectures"
+    ]
+  },
+  {
     "slug": "2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models",
     "kind": "daily",
     "year": 2026,

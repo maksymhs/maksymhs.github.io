@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>PerfectTed is making AI everyone’s advantage</title>
+      <link>https://maksym.site/radar/2026-12-18-perfectted-making-ai-everyone-advantage/</link>
+      <guid>https://maksym.site/radar/2026-12-18-perfectted-making-ai-everyone-advantage/</guid>
+      <pubDate>Fri, 18 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with OpenAI: PerfectTed is making AI everyone’s advantage</description>
+    </item>
+    <item>
       <title>Google&#39;s Earth AI fights disease outbreaks with new models</title>
       <link>https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/</link>
       <guid>https://maksym.site/radar/2026-12-17-google-earth-ai-fights-disease-outbreaks-new-models/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-27-verifiable-social-reasoning-llm-assistants/</guid>
       <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
       <description>Today&#39;s picks start with Google Research: Verifiable Social Reasoning for LLM Assistants</description>
-    </item>
-    <item>
-      <title>GPT-6 models design proteins, OpenAI claims math breakthrough</title>
-      <link>https://maksym.site/radar/2026-11-26-gpt-6-models-design-proteins-openai-claims-math-breakthrough/</link>
-      <guid>https://maksym.site/radar/2026-11-26-gpt-6-models-design-proteins-openai-claims-math-breakthrough/</guid>
-      <pubDate>Thu, 26 Nov 2026 06:00:00 GMT</pubDate>
-      <description>OpenAI&#39;s GPT-6 models show new capabilities in protein design and math problem-solving, while Anthropic tests Claude&#39;s robustness.</description>
     </item>
   </channel>
 </rss>
