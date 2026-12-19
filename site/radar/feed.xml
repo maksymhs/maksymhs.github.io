@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Arabic ASR with NVIDIA Nemotron 3.5: Why Prompt Language Matters</title>
+      <link>https://maksym.site/radar/2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters/</link>
+      <guid>https://maksym.site/radar/2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters/</guid>
+      <pubDate>Sat, 19 Dec 2026 06:00:00 GMT</pubDate>
+      <description>A new study on Arabic Automatic Speech Recognition (ASR) using NVIDIA Nemotron 3.5 Transcribe shows significant improvements with Arabic prompts over English ones. This has practical implications for backend teams working with multilingual speech data.</description>
+    </item>
+    <item>
       <title>PerfectTed is making AI everyone’s advantage</title>
       <link>https://maksym.site/radar/2026-12-18-perfectted-making-ai-everyone-advantage/</link>
       <guid>https://maksym.site/radar/2026-12-18-perfectted-making-ai-everyone-advantage/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/</guid>
       <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
       <description>Microsoft&#39;s Azure AI Gateway is now generally available, supporting multiple AI models and offering a cost-based model router.</description>
-    </item>
-    <item>
-      <title>Verifiable Social Reasoning for LLM Assistants</title>
-      <link>https://maksym.site/radar/2026-11-27-verifiable-social-reasoning-llm-assistants/</link>
-      <guid>https://maksym.site/radar/2026-11-27-verifiable-social-reasoning-llm-assistants/</guid>
-      <pubDate>Fri, 27 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Today&#39;s picks start with Google Research: Verifiable Social Reasoning for LLM Assistants</description>
     </item>
   </channel>
 </rss>

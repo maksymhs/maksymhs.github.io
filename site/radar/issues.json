@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "Arabic ASR with NVIDIA Nemotron 3.5: Why Prompt Language Matters",
+    "intro": "A new study on Arabic Automatic Speech Recognition (ASR) using NVIDIA Nemotron 3.5 Transcribe shows significant improvements with Arabic prompts over English ones. This has practical implications for backend teams working with multilingual speech data.",
+    "date": "2026-12-19T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+      "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+      "https://about.fb.com/news/2026/12/meta-2026-highlights-ai-glasses-data-centers-muse-youth-well-being/"
+    ]
+  },
+  {
     "slug": "2026-12-18-perfectted-making-ai-everyone-advantage",
     "kind": "daily",
     "year": 2026,
