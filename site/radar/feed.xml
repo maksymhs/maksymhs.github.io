@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Qodo speeds up code reviews with GPT-6</title>
+      <link>https://maksym.site/radar/2026-12-20-qodo-speeds-up-code-reviews-gpt-6/</link>
+      <guid>https://maksym.site/radar/2026-12-20-qodo-speeds-up-code-reviews-gpt-6/</guid>
+      <pubDate>Sun, 20 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Qodo&#39;s new code review capabilities with GPT-6 can save thousands of hours annually for enterprises, but the real benefits depend on integration and use cases.</description>
+    </item>
+    <item>
       <title>Arabic ASR with NVIDIA Nemotron 3.5: Why Prompt Language Matters</title>
       <link>https://maksym.site/radar/2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters/</link>
       <guid>https://maksym.site/radar/2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-11-29-google-maxtext-framework-scales-llm-context-14m-tokens/</guid>
       <pubDate>Sun, 29 Nov 2026 06:00:00 GMT</pubDate>
       <description>Google has enhanced its MaxText training framework, enabling long-context training up to 14 million tokens. This advancement has practical implications for backend teams working with large language models.</description>
-    </item>
-    <item>
-      <title>Azure AI Gateway now generally available</title>
-      <link>https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/</link>
-      <guid>https://maksym.site/radar/2026-11-28-azure-ai-gateway-now-generally-available/</guid>
-      <pubDate>Sat, 28 Nov 2026 06:00:00 GMT</pubDate>
-      <description>Microsoft&#39;s Azure AI Gateway is now generally available, supporting multiple AI models and offering a cost-based model router.</description>
     </item>
   </channel>
 </rss>

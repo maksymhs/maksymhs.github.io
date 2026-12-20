@@ -1,5 +1,20 @@
 [
   {
+    "slug": "2026-12-20-qodo-speeds-up-code-reviews-gpt-6",
+    "kind": "daily",
+    "year": 2026,
+    "week": 51,
+    "title": "Qodo speeds up code reviews with GPT-6",
+    "intro": "Qodo's new code review capabilities with GPT-6 can save thousands of hours annually for enterprises, but the real benefits depend on integration and use cases.",
+    "date": "2026-12-20T06:00:00.000Z",
+    "count": 3,
+    "links": [
+      "https://openai.com/business/customer-stories/qodo",
+      "https://openai.com/index/introducing-gpt-live-1-2",
+      "https://latent.space/p/ainews-claude-conjectures/"
+    ]
+  },
+  {
     "slug": "2026-12-19-arabic-asr-nvidia-nemotron-3-5-why-prompt-language-matters",
     "kind": "daily",
     "year": 2026,
