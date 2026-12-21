@@ -1,5 +1,20 @@
 [
   {
+    "slug": "2026-12-21-github-copilot-fusion-cuts-agentic-coding-costs",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "GitHub's Copilot Fusion cuts agentic coding costs",
+    "intro": "GitHub's new Copilot Fusion optimizes agentic coding tasks, reducing costs and improving performance. Here is why it matters for backend teams.",
+    "date": "2026-12-21T06:00:00.000Z",
+    "count": 3,
+    "links": [
+      "https://www.infoq.com/news/2026/12/copilot-fusion-orchestration/",
+      "https://aws.amazon.com/blogs/machine-learning/set-numeric-targets-in-amazon-sagemaker-ai-inference-recommendations/",
+      "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+    ]
+  },
+  {
     "slug": "2026-12-20-qodo-speeds-up-code-reviews-gpt-6",
     "kind": "daily",
     "year": 2026,
