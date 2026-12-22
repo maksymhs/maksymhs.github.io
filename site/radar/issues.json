@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-22-introducing-claude-opus-5-6-claude-sonnet-5-6",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "intro": "Today's picks start with Anthropic: Introducing Claude Opus 5.6 and Claude Sonnet 5.6",
+    "date": "2026-12-22T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "https://inside.java/2026/12/21/beyond-java-vector-api/",
+      "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "https://thenewstack.io/gpt62-cyber-binary-scanning/"
+    ]
+  },
+  {
     "slug": "2026-12-21-github-copilot-fusion-cuts-agentic-coding-costs",
     "kind": "daily",
     "year": 2026,
