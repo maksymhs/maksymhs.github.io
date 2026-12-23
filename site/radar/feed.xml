@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>OpenAI&#39;s GPT-6.3 Astra boosts financial reasoning in ChatGPT</title>
+      <link>https://maksym.site/radar/2026-12-23-openai-gpt-6-3-astra-boosts-financial-reasoning-chatgpt/</link>
+      <guid>https://maksym.site/radar/2026-12-23-openai-gpt-6-3-astra-boosts-financial-reasoning-chatgpt/</guid>
+      <pubDate>Wed, 23 Dec 2026 06:00:00 GMT</pubDate>
+      <description>OpenAI&#39;s new GPT-6.3 Astra model improves financial reasoning and judgment, which is crucial for backend teams working in fintech.</description>
+    </item>
+    <item>
       <title>Introducing Claude Opus 5.6 and Claude Sonnet 5.6</title>
       <link>https://maksym.site/radar/2026-12-22-introducing-claude-opus-5-6-claude-sonnet-5-6/</link>
       <guid>https://maksym.site/radar/2026-12-22-introducing-claude-opus-5-6-claude-sonnet-5-6/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-03-datasette-1-0a47-brings-new-table-features/</guid>
       <pubDate>Thu, 03 Dec 2026 06:00:00 GMT</pubDate>
       <description>Datasette 1.0a47 introduces significant improvements for table management, including reordering columns and customizable label templates.</description>
-    </item>
-    <item>
-      <title>Google Antigravity&#39;s new tools for scientific data curation and citation verification</title>
-      <link>https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/</link>
-      <guid>https://maksym.site/radar/2026-12-02-google-antigravity-new-tools-scientific-data-curation-citation/</guid>
-      <pubDate>Wed, 02 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Google DeepMind has introduced new tools in Antigravity for scientific data curation and citation verification, which could significantly impact how backend engineers handle data integrity and provenance.</description>
     </item>
   </channel>
 </rss>

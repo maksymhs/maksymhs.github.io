@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-23-openai-gpt-6-3-astra-boosts-financial-reasoning-chatgpt",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "OpenAI's GPT-6.3 Astra boosts financial reasoning in ChatGPT",
+    "intro": "OpenAI's new GPT-6.3 Astra model improves financial reasoning and judgment, which is crucial for backend teams working in fintech.",
+    "date": "2026-12-23T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://openai.com/index/chatgpt-financial-services-updates",
+      "https://www.infoq.com/articles/your-evals-are-lying-to-you-debugging-llm-as-judge-and-rag/",
+      "https://www.infoq.com/news/2026/12/ai-code-review/",
+      "https://aws.amazon.com/blogs/machine-learning/how-sap-post-trained-amazon-nova-for-abap-and-proprietary-enterprise-code-with-amazon-nova-forge/"
+    ]
+  },
+  {
     "slug": "2026-12-22-introducing-claude-opus-5-6-claude-sonnet-5-6",
     "kind": "daily",
     "year": 2026,
