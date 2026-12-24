@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "intro": "Today's picks start with Latent Space: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines",
+    "date": "2026-12-24T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://latent.space/p/ainews-agent-oversight/",
+      "https://arstechnica.com/ai/2026/12/avoid-americanisms-drowning-in-ai-complaints-uk-judge-suggests-better-prompts/",
+      "https://aws.amazon.com/blogs/machine-learning/centralize-your-dashboards-in-aws-quick-with-agentic-bi-migration/",
+      "https://foojay.io/today/java-aot-cache-java-24-to-28/"
+    ]
+  },
+  {
     "slug": "2026-12-23-openai-gpt-6-3-astra-boosts-financial-reasoning-chatgpt",
     "kind": "daily",
     "year": 2026,
