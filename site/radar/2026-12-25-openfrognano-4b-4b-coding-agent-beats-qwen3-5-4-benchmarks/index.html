@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks · Radar 2026-12-25 · Maksym</title>
+  <meta name="description" content="OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/">
+  <meta property="og:title" content="OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks · Radar 2026-12-25 · Maksym">
+  <meta property="og:description" content="OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks","description":"OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.","datePublished":"2026-12-25T06:00:00.000Z","dateModified":"2026-12-25T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/","mainEntityOfPage":"https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio","url":"https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/","datePublished":"2026-12-24","publisher":{"@type":"Organization","name":"InfoQ"}},{"@type":"CreativeWork","name":"The Death of Human Code Review? — Greptile CEO Daksh Gupta","url":"https://latent.space/p/greptile/","datePublished":"2026-12-24","publisher":{"@type":"Organization","name":"Latent Space"}},{"@type":"CreativeWork","name":"Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore","url":"https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/","datePublished":"2026-12-24","publisher":{"@type":"Organization","name":"AWS Machine Learning"}},{"@type":"CreativeWork","name":"The JPA stock race your Spring test can hide","url":"https://foojay.io/today/jpa-stock-race-spring-tests/","datePublished":"2026-12-23","publisher":{"@type":"Organization","name":"Foojay"}}],"@id":"https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks · Radar 2026-12-25 · Maksym">
+<meta name="twitter:description" content="OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks</h1>
+        <p class="post-meta">25 Dec 2026 · 4 picks</p>
+        <p class="post-intro">OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/" target="_blank" rel="noopener">OpenFrogNano-4B is a Tiny Coding Agents Built Using Loop RL that Outperforms its Qwen3.5-4 Foundatio</a></h2>
+            <p class="radar-src">InfoQ · 24 Dec 2026</p>
+            <p>OpenFrogNano-4B, an open-source 4-billion-parameter coding agent, has been released by Tiiny. It is based on Qwen3.5-4 and reproduces and extends Microsoft&#39;s FrogNano-4B research. According to Tiiny, OpenFrogNano-4B achieved 61.33% avg@3 on SWE-bench Verified and 51.61% avg@3 on SWE-bench Pro V2. It also scored 23/25 on YouTube&#39;s Bench Tested AI channel. Running coding tasks with a 4B model presents particular challenges, especially on CPU-only cloud VMs with limited RAM. I would check how this model performs in real-world scenarios, particularly in environments with constrained resources. It is crucial to evaluate its reliability and efficiency in handling complex coding tasks before integrating it into production systems.</p>
+          </li>
+          <li>
+            <h2><a href="https://latent.space/p/greptile/" target="_blank" rel="noopener">The Death of Human Code Review? — Greptile CEO Daksh Gupta</a></h2>
+            <p class="radar-src">Latent Space · 24 Dec 2026</p>
+            <p>Greptile&#39;s CEO, Daksh Gupta, discusses the shift towards AI-driven code reviews. By the end of 2024, review bots accounted for most of Greptile’s API usage, according to Latent Space. Greptile reports that its $1 Base review caught 69.8% of severe and critical bugs on its own Validation Bench. The trend is worth watching, as it could significantly impact code quality and team dynamics.</p>
+          </li>
+          <li>
+            <h2><a href="https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/" target="_blank" rel="noopener">Bring third-party guardrails to your AI agents in Amazon Bedrock AgentCore</a></h2>
+            <p class="radar-src">AWS Machine Learning · 24 Dec 2026</p>
+            <p>Amazon Bedrock AgentCore now supports third-party guardrails, allowing security checks on prompts, model responses, and tool interactions, according to AWS Machine Learning. Five providers are available at launch, with CrowdStrike planned for support. This integration is important for enhancing security in AI-driven workflows.</p>
+          </li>
+          <li>
+            <h2><a href="https://foojay.io/today/jpa-stock-race-spring-tests/" target="_blank" rel="noopener">The JPA stock race your Spring test can hide</a></h2>
+            <p class="radar-src">Foojay · 23 Dec 2026</p>
+            <p>Foojay highlights a hidden race condition in Spring tests using JPA. The issue arises when a test thread changes the stock level but hasn&#39;t committed the transaction. The fix involves a conditional update in the ItemRepository. This is a good reminder to review transaction management in Spring applications to prevent similar race conditions.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/" rel="prev">Previous: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>

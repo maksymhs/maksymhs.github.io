@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks",
+    "intro": "OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.",
+    "date": "2026-12-25T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/openfrognano-4b-coding-agent/",
+      "https://latent.space/p/greptile/",
+      "https://aws.amazon.com/blogs/machine-learning/bring-third-party-guardrails-to-your-ai-agents-in-amazon-bedrock-agentcore/",
+      "https://foojay.io/today/jpa-stock-race-spring-tests/"
+    ]
+  },
+  {
     "slug": "2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines",
     "kind": "daily",
     "year": 2026,

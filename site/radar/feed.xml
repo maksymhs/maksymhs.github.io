@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks</title>
+      <link>https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/</link>
+      <guid>https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/</guid>
+      <pubDate>Fri, 25 Dec 2026 06:00:00 GMT</pubDate>
+      <description>OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.</description>
+    </item>
+    <item>
       <title>[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines</title>
       <link>https://maksym.site/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/</link>
       <guid>https://maksym.site/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</guid>
       <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
       <description>Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.</description>
-    </item>
-    <item>
-      <title>Handling Irreducibility in JVM&#39;s C2 Compiler</title>
-      <link>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</link>
-      <guid>https://maksym.site/radar/2026-12-04-handling-irreducibility-jvm-c2-compiler/</guid>
-      <pubDate>Fri, 04 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Oskar&#39;s master&#39;s thesis on handling irreducibility in the JVM&#39;s C2 compiler highlights challenges and solutions for optimizing Java bytecode.</description>
     </item>
   </channel>
 </rss>
