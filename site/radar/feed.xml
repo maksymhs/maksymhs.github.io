@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Cloudflare Radar 2026: Bots Dominate, Claude Leads AI Agents, and PQ-TLS Adoption Soars</title>
+      <link>https://maksym.site/radar/2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq/</link>
+      <guid>https://maksym.site/radar/2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq/</guid>
+      <pubDate>Sat, 26 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Cloudflare&#39;s 2026 Radar report reveals significant shifts in web traffic patterns, AI agent usage, and security practices. Bots now outnumber humans, Claude leads AI agent requests, and post-quantum encryption has seen widespread adoption.</description>
+    </item>
+    <item>
       <title>OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks</title>
       <link>https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/</link>
       <guid>https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-06-joint-statement-openai-anthropic-recent-advances-cryptography/</guid>
       <pubDate>Sun, 06 Dec 2026 06:00:00 GMT</pubDate>
       <description>Today&#39;s picks start with OpenAI: Joint statement from OpenAI and Anthropic on recent advances in cryptography</description>
-    </item>
-    <item>
-      <title>AI model pretraining loss trends and their implications</title>
-      <link>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</link>
-      <guid>https://maksym.site/radar/2026-12-05-ai-model-pretraining-loss-trends-their-implications/</guid>
-      <pubDate>Sat, 05 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Pretraining loss trends for major AI models reveal insights into their capabilities and the challenges of measuring progress.</description>
     </item>
   </channel>
 </rss>

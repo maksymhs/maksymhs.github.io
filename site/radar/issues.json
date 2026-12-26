@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "Cloudflare Radar 2026: Bots Dominate, Claude Leads AI Agents, and PQ-TLS Adoption Soars",
+    "intro": "Cloudflare's 2026 Radar report reveals significant shifts in web traffic patterns, AI agent usage, and security practices. Bots now outnumber humans, Claude leads AI agent requests, and post-quantum encryption has seen widespread adoption.",
+    "date": "2026-12-26T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/cloudflare-radar-2026/",
+      "https://thenewstack.io/letta-frontiermemory-kimi-benchmark/",
+      "https://thenewstack.io/fermion-neutrino-2-local/",
+      "https://www.wired.com/story/youll-need-to-update-your-phone-more-often-now/"
+    ]
+  },
+  {
     "slug": "2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks",
     "kind": "daily",
     "year": 2026,
