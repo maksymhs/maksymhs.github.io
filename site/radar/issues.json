@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-27-cloudflare-infire-rust-inference-engine-designed-more-efficient",
+    "kind": "daily",
+    "year": 2026,
+    "week": 52,
+    "title": "Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+    "intro": "Today's picks start with InfoQ: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization",
+    "date": "2026-12-27T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/cloudflare-infire-rust-inference/",
+      "https://inside.java/2026/12/26/project-amber-whats-happening/",
+      "https://www.baeldung.com/quarkus-4-news",
+      "https://simonwillison.net/2026/Dec/26/sholto-douglas/"
+    ]
+  },
+  {
     "slug": "2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq",
     "kind": "daily",
     "year": 2026,
