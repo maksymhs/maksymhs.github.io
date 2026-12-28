@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-28-ai-lean-theorem-prover-verify-critical-code",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "AI and Lean theorem prover verify critical code",
+    "intro": "Levent Alp used Anthropic's Claude and the Lean theorem prover to verify a formal proof of the Riemann Hypothesis, a breakthrough with implications for critical code verification in backend systems.",
+    "date": "2026-12-28T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/lean-code-verification/",
+      "https://thenewstack.io/perplexity-agents-faster-sessions/",
+      "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/"
+    ]
+  },
+  {
     "slug": "2026-12-27-cloudflare-infire-rust-inference-engine-designed-more-efficient",
     "kind": "daily",
     "year": 2026,
