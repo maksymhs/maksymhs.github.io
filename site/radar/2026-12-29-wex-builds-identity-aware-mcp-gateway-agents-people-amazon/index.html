@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock · Radar 2026-12-29 · Maksym</title>
+  <meta name="description" content="WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.">
+  <link rel="canonical" href="https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="prev" href="https://maksym.site/radar/2026-12-28-ai-lean-theorem-prover-verify-critical-code/">
+  <meta name="theme-color" content="#0d1219">
+  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png?v=wordmark-v1"><link rel="icon" type="image/svg+xml" href="/favicon.svg?v=wordmark-v1">
+  <link rel="alternate" type="application/rss+xml" title="Maksym · Radar" href="/radar/feed.xml">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/">
+  <meta property="og:title" content="WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock · Radar 2026-12-29 · Maksym">
+  <meta property="og:description" content="WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.">
+  <meta property="og:image" content="https://maksym.site/og.png?v=bb9981a9">
+  <meta property="og:image:width" content="1730">
+  <meta property="og:image:height" content="909">
+  <meta property="og:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image:alt" content="Maksym — Backend systems, tools and engineering notes. Madrid, Spain.">
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Person","@id":"https://maksym.site/#maksym","name":"Maksym","url":"https://maksym.site/","jobTitle":"Senior Backend Engineer","description":"Java and Spring Boot backend engineer with 10+ years in banking and telecommunications, based in Madrid, Spain.","address":{"@type":"PostalAddress","addressLocality":"Madrid","addressCountry":"ES"},"sameAs":["https://github.com/maksymhs","https://www.linkedin.com/in/herasymenko"],"knowsAbout":["Java","Spring Boot","Distributed systems","Microservices","Event-driven architecture","PostgreSQL","AWS SQS","Observability","Developer tools"],"knowsLanguage":["Spanish","Russian","Ukrainian","English"],"subjectOf":{"@type":"CreativeWork","url":"https://maksym.site/llms-full.txt","encodingFormat":"text/markdown"}},{"@type":"WebSite","@id":"https://maksym.site/#website","url":"https://maksym.site/","name":"Maksym","inLanguage":"en","publisher":{"@id":"https://maksym.site/#maksym"},"about":{"@id":"https://maksym.site/#maksym"}},{"@type":"BlogPosting","headline":"WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock","description":"WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.","datePublished":"2026-12-29T06:00:00.000Z","dateModified":"2026-12-29T06:00:00.000Z","inLanguage":"en","articleSection":"AI and backend engineering","url":"https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/","mainEntityOfPage":"https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/","image":"https://maksym.site/og.png?v=bb9981a9","isPartOf":{"@id":"https://maksym.site/#website"},"author":{"@id":"https://maksym.site/#maksym"},"publisher":{"@type":"Person","name":"Maksym","url":"https://maksym.site"},"citation":[{"@type":"CreativeWork","name":"How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore","url":"https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/","datePublished":"2026-12-28","publisher":{"@type":"Organization","name":"AWS Machine Learning"}},{"@type":"CreativeWork","name":"Introducing Amazon Bedrock Managed Agents for OpenAI (preview)","url":"https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/","datePublished":"2026-12-28","publisher":{"@type":"Organization","name":"AWS Machine Learning"}},{"@type":"CreativeWork","name":"Astryx: Building a Design System With the Community","url":"https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/","datePublished":"2026-12-28","publisher":{"@type":"Organization","name":"Meta Engineering"}},{"@type":"CreativeWork","name":"The TornadoVM AI Connector: TornadoVM Docs and Examples Inside Claude, ChatGPT and Grok","url":"https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/","datePublished":"2026-12-29","publisher":{"@type":"Organization","name":"Foojay"}}],"@id":"https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/#page","about":{"@id":"https://maksym.site/#maksym"}}]}</script>
+  <script>(()=>{let theme;try{theme=localStorage.getItem('theme')}catch{}if(theme!=='light'&&theme!=='dark')theme=matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';document.documentElement.dataset.theme=theme;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',theme==='dark'?'#0d1219':'#fafbfd')})()</script>
+  <link rel="stylesheet" href="/assets/site.css">
+  <script src="/assets/site.js" defer></script>
+<link rel="stylesheet" href="/assets/portfolio.css"><script src="/assets/portfolio.js" defer></script>
+<link rel="alternate" type="text/markdown" href="/llms.txt" title="llms.txt">
+<link rel="alternate" type="text/markdown" href="/llms-full.txt" title="Full professional profile">
+<meta name="twitter:title" content="WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock · Radar 2026-12-29 · Maksym">
+<meta name="twitter:description" content="WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.">
+<meta name="twitter:image" content="https://maksym.site/og.png">
+</head>
+<body class="portfolio p-radar">
+  <a class="skip" href="#content">Skip to content</a>
+  <div class="wrap p-wrap">
+    <main id="content">
+      <article class="post">
+        <nav class="home-links radar-back" aria-label="Page navigation"><a href="/radar/"><span aria-hidden="true">←</span> Back to Radar</a></nav>
+        <h1>WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock</h1>
+        <p class="post-meta">29 Dec 2026 · 4 picks</p>
+        <p class="post-intro">WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.</p>
+        <ol class="radar-items">
+          <li>
+            <h2><a href="https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/" target="_blank" rel="noopener">How WEX built a shared, identity-aware MCP Gateway for people and agents with Amazon Bedrock AgentCore</a></h2>
+            <p class="radar-src">AWS Machine Learning · 28 Dec 2026</p>
+            <p>WEX, a global leader in intelligent payment solutions, has built a shared, identity-aware MCP Gateway for people and agents using Amazon Bedrock AgentCore. The gateway authenticates every caller, decides what actions it can perform, obtains the necessary downstream credentials, and records the results. According to AWS Machine Learning, the gateway uses custom JSON Web Token (JWT) authorization, flexible targets, and request and response interceptors. It supports multiple types of targets, including MCP servers, OpenAPI-described REST APIs, and private resources through Amazon VPC Lattice. The gateway uses Okta for identity management and includes dedicated gateways for different service domains such as Atlassian, GitHub, Google Workspace, and Splunk. It also uses Amazon CloudFront and AWS WAF for request routing and security. I would check how this approach can improve the security and scalability of agent interactions in backend systems, especially in regulated environments.</p>
+          </li>
+          <li>
+            <h2><a href="https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/" target="_blank" rel="noopener">Introducing Amazon Bedrock Managed Agents for OpenAI (preview)</a></h2>
+            <p class="radar-src">AWS Machine Learning · 28 Dec 2026</p>
+            <p>Amazon Bedrock Managed Agents for OpenAI (BMA) is now in preview, allowing the building and running of stateful, long-running agents with OpenAI models. According to AWS Machine Learning, BMA keeps inference and session state on Amazon Bedrock while executing tools on controlled compute resources. This can be a significant step forward for backend engineers looking to integrate AI capabilities into their systems without compromising on security or control.</p>
+          </li>
+          <li>
+            <h2><a href="https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/" target="_blank" rel="noopener">Astryx: Building a Design System With the Community</a></h2>
+            <p class="radar-src">Meta Engineering · 28 Dec 2026</p>
+            <p>Meta Engineering has open-sourced Astryx, a design system built from eight years of internal usage at Meta. According to Meta Engineering, Astryx has garnered over 36K GitHub stars and over 2.8K forks since its launch in June 2026. The Astryx website has seen over 808K visitors, and its packages have recorded millions of npm downloads. I would check how Astryx can be integrated into backend projects to ensure consistent and scalable design practices.</p>
+          </li>
+          <li>
+            <h2><a href="https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/" target="_blank" rel="noopener">The TornadoVM AI Connector: TornadoVM Docs and Examples Inside Claude, ChatGPT and Grok</a></h2>
+            <p class="radar-src">Foojay · 29 Dec 2026</p>
+            <p>The TornadoVM AI connector provides documentation, API reference, and runnable examples for TornadoVM to AI assistants like Claude, ChatGPT, and Grok. According to Foojay, the connector uses the TornadoVM 8.2.0 release and the TornadoVM benchmark suite. This can be a valuable resource for backend engineers looking to leverage AI for documentation and code examples.</p>
+          </li>
+        </ol>
+        <p class="post-end"><a href="/radar/">← All issues</a> · <a href="/radar/2026-12-28-ai-lean-theorem-prover-verify-critical-code/" rel="prev">Previous: AI and Lean theorem prover verify critical code</a></p>
+      </article>
+    </main>
+<footer class="foot p-footer"><nav aria-label="Footer"><a href="/radar/feed.xml" aria-label="RSS — Radar feed">RSS</a></nav></footer>
+  </div>
+</body>
+</html>

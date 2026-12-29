@@ -25,11 +25,11 @@ AI assistants can query his profile directly through a public MCP server (no aut
 - [All issues](https://maksym.site/radar/): daily news from the LLM and AI world and backend engineering, with a short take on each (RSS and MCP available)
 - [RSS](https://maksym.site/radar/feed.xml)
 <!-- radar:start -->
+- [WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock](https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/): WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.
 - [AI and Lean theorem prover verify critical code](https://maksym.site/radar/2026-12-28-ai-lean-theorem-prover-verify-critical-code/): Levent Alp used Anthropic's Claude and the Lean theorem prover to verify a formal proof of the Riemann Hypothesis, a breakthrough with implications for critical code verification in backend systems.
 - [Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization](https://maksym.site/radar/2026-12-27-cloudflare-infire-rust-inference-engine-designed-more-efficient/): Today's picks start with InfoQ: Cloudflare Infire is a Rust Inference Engine Designed for More Efficient GPU Utilization
 - [Cloudflare Radar 2026: Bots Dominate, Claude Leads AI Agents, and PQ-TLS Adoption Soars](https://maksym.site/radar/2026-12-26-cloudflare-radar-2026-bots-dominate-claude-leads-ai-agents-pq/): Cloudflare's 2026 Radar report reveals significant shifts in web traffic patterns, AI agent usage, and security practices. Bots now outnumber humans, Claude leads AI agent requests, and post-quantum encryption has seen widespread adoption.
 - [OpenFrogNano-4B: 4B coding agent beats Qwen3.5-4 on benchmarks](https://maksym.site/radar/2026-12-25-openfrognano-4b-4b-coding-agent-beats-qwen3-5-4-benchmarks/): OpenFrogNano-4B, a 4B-parameter coding agent, outperforms Qwen3.5-4 on key benchmarks. I look at its performance and the challenges of running coding tasks with such models.
-- [[AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines](https://maksym.site/radar/2026-12-24-ainews-agent-oversight-openai-eim-1-anthropic-thinking-machines/): Today's picks start with Latent Space: [AINews] Agent Oversight at OpenAI (EIM-1), Anthropic and Thinking Machines
 <!-- radar:end -->
 
 ## Optional

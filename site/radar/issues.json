@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock",
+    "intro": "WEX has created a shared, identity-aware MCP Gateway using Amazon Bedrock AgentCore, addressing the need for secure and scalable agent interactions.",
+    "date": "2026-12-29T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://aws.amazon.com/blogs/machine-learning/how-wex-built-a-shared-identity-aware-mcp-gateway-for-people-and-agents-with-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/introducing-amazon-bedrock-managed-agents-for-openai-preview/",
+      "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "https://foojay.io/today/tornadovm-ai-connector-docs-and-examples-inside-claude-chatgpt-grok/"
+    ]
+  },
+  {
     "slug": "2026-12-28-ai-lean-theorem-prover-verify-critical-code",
     "kind": "daily",
     "year": 2026,
