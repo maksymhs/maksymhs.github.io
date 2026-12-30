@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
+      <link>https://maksym.site/radar/2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon/</link>
+      <guid>https://maksym.site/radar/2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon/</guid>
+      <pubDate>Wed, 30 Dec 2026 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with AWS Machine Learning: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</description>
+    </item>
+    <item>
       <title>WEX builds identity-aware MCP Gateway for agents and people with Amazon Bedrock</title>
       <link>https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/</link>
       <guid>https://maksym.site/radar/2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</guid>
       <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
       <description>Databox&#39;s AI analyst Genie now remembers user preferences and chat history, thanks to Amazon Bedrock AgentCore Memory. This update could change how backend teams think about personalization.</description>
-    </item>
-    <item>
-      <title>PayPal&#39;s MCP Gateway handles 3.6M tool calls across 200 servers</title>
-      <link>https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/</link>
-      <guid>https://maksym.site/radar/2026-12-09-paypal-mcp-gateway-handles-3-6m-tool-calls-across-200-servers/</guid>
-      <pubDate>Wed, 09 Dec 2026 06:00:00 GMT</pubDate>
-      <description>PayPal&#39;s MCP gateway shows how large-scale tool integration can be managed securely and efficiently. I would check how their approach to identity and access management could apply to internal tooling.</description>
     </item>
   </channel>
 </rss>

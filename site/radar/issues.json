@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+    "intro": "Today's picks start with AWS Machine Learning: No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore",
+    "date": "2026-12-30T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/",
+      "https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/",
+      "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+    ]
+  },
+  {
     "slug": "2026-12-29-wex-builds-identity-aware-mcp-gateway-agents-people-amazon",
     "kind": "daily",
     "year": 2026,
