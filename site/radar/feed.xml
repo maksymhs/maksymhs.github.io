@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>AI agents get real device access via TestMu Embody</title>
+      <link>https://maksym.site/radar/2026-12-31-ai-agents-get-real-device-access-via-testmu-embody/</link>
+      <guid>https://maksym.site/radar/2026-12-31-ai-agents-get-real-device-access-via-testmu-embody/</guid>
+      <pubDate>Thu, 31 Dec 2026 06:00:00 GMT</pubDate>
+      <description>New sandboxed environments are bridging the gap between LLM-based coding agents and physical hardware testing.</description>
+    </item>
+    <item>
       <title>No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore</title>
       <link>https://maksym.site/radar/2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon/</link>
       <guid>https://maksym.site/radar/2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-11-introducing-gpt-6-3-astra/</guid>
       <pubDate>Fri, 11 Dec 2026 06:00:00 GMT</pubDate>
       <description>Today&#39;s picks start with OpenAI: Introducing GPT‑6.3 Astra</description>
-    </item>
-    <item>
-      <title>Databox&#39;s Genie gains long-term memory with Amazon Bedrock</title>
-      <link>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</link>
-      <guid>https://maksym.site/radar/2026-12-10-databox-genie-gains-long-term-memory-amazon-bedrock/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Databox&#39;s AI analyst Genie now remembers user preferences and chat history, thanks to Amazon Bedrock AgentCore Memory. This update could change how backend teams think about personalization.</description>
     </item>
   </channel>
 </rss>

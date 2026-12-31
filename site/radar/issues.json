@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2026-12-31-ai-agents-get-real-device-access-via-testmu-embody",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "AI agents get real device access via TestMu Embody",
+    "intro": "New sandboxed environments are bridging the gap between LLM-based coding agents and physical hardware testing.",
+    "date": "2026-12-31T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/testmu-ai-embody/",
+      "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/",
+      "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/",
+      "https://www.infoq.com/articles/performance-testing-platform-self-service/"
+    ]
+  },
+  {
     "slug": "2026-12-30-no-human-no-browser-no-problem-governed-model-access-amazon",
     "kind": "daily",
     "year": 2026,
