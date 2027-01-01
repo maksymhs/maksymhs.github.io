@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2027-01-01-google-harbor-converge-atif-v2-0-record-ai-agent-trajectories",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+    "intro": "Today's picks start with InfoQ: Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+    "date": "2027-01-01T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/",
+      "https://thenewstack.io/brendan-gregg-performance-prompts/",
+      "https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/",
+      "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/"
+    ]
+  },
+  {
     "slug": "2026-12-31-ai-agents-get-real-device-access-via-testmu-embody",
     "kind": "daily",
     "year": 2026,
