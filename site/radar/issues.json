@@ -1,5 +1,21 @@
 [
   {
+    "slug": "2027-01-02-creating-luck-latent-space-ft-gergely-orosz-2026-greatest-hits",
+    "kind": "daily",
+    "year": 2026,
+    "week": 53,
+    "title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+    "intro": "Today's picks start with Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
+    "date": "2027-01-02T06:00:00.000Z",
+    "count": 4,
+    "links": [
+      "https://latent.space/p/2026-recap/",
+      "https://huggingface.co/blog/agentic-resource-discovery",
+      "https://www.infoq.com/presentations/llm-evaluations-healthcare-production/",
+      "https://www.infoq.com/news/2026/12/dbtrail-postgresql-analytics/"
+    ]
+  },
+  {
     "slug": "2027-01-01-google-harbor-converge-atif-v2-0-record-ai-agent-trajectories",
     "kind": "daily",
     "year": 2026,

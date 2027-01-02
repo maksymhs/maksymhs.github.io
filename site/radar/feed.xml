@@ -6,6 +6,13 @@
     <description>Daily news from the LLM and AI world and backend engineering, with a short take on each.</description>
     <language>en</language>
     <item>
+      <title>Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</title>
+      <link>https://maksym.site/radar/2027-01-02-creating-luck-latent-space-ft-gergely-orosz-2026-greatest-hits/</link>
+      <guid>https://maksym.site/radar/2027-01-02-creating-luck-latent-space-ft-gergely-orosz-2026-greatest-hits/</guid>
+      <pubDate>Sat, 02 Jan 2027 06:00:00 GMT</pubDate>
+      <description>Today&#39;s picks start with Latent Space: Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)</description>
+    </item>
+    <item>
       <title>Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses</title>
       <link>https://maksym.site/radar/2027-01-01-google-harbor-converge-atif-v2-0-record-ai-agent-trajectories/</link>
       <guid>https://maksym.site/radar/2027-01-01-google-harbor-converge-atif-v2-0-record-ai-agent-trajectories/</guid>
@@ -137,13 +144,6 @@
       <guid>https://maksym.site/radar/2026-12-13-openai-says-gpt-6-3-astra-now-natively-understands-video-audio/</guid>
       <pubDate>Sun, 13 Dec 2026 06:00:00 GMT</pubDate>
       <description>Today&#39;s picks start with The Verge AI: OpenAI says GPT-6.3 Astra now natively understands video and audio</description>
-    </item>
-    <item>
-      <title>Quarkus 4.0 raises the bar with Java 21 and new networking layer</title>
-      <link>https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/</link>
-      <guid>https://maksym.site/radar/2026-12-12-quarkus-4-0-raises-bar-java-21-new-networking-layer/</guid>
-      <pubDate>Sat, 12 Dec 2026 06:00:00 GMT</pubDate>
-      <description>Quarkus 4.0 is out with Java 21, Vert.x 5, and new experimental features. I would check how these changes affect backend teams.</description>
     </item>
   </channel>
 </rss>
